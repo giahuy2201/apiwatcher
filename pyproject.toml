@@ -1,0 +1,22 @@
+[project]
+name = "apiwatcher"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Huy Nguyen"}
+]
+readme = "README.md"
+requires-python = ">=3.13,<4.0"
+dependencies = [
+    "fastapi (>=0.118.0,<0.119.0)",
+    "pydantic (>=2.11.9,<3.0.0)",
+    "influxdb-client (>=1.49.0,<2.0.0)",
+    "jsonpath-ng (>=1.7.0,<2.0.0)",
+    "sqlalchemy (>=2.0.43,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
